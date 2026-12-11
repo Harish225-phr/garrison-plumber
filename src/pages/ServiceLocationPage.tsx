@@ -47,10 +47,10 @@ export default function ServiceLocationPage() {
   const a = area;
   const path = `/${s.slug}-${a.slug}-nc`;
   const title = `${s.name} in ${a.name}, ${a.state}`;
-  const desc = `${s.excerpt} Garrison Plumbing serves ${a.name}, ${a.state}. Call ${PHONE_DISPLAY} to confirm availability.`;
+  const desc = `${s.excerpt} We serve ${a.name}, ${a.state}. Call ${PHONE_DISPLAY} to confirm availability.`;
 
   useSeo({
-    title: `${title} | Garrison Plumbing`,
+    title: `${title} | Pittsboro, NC Plumber`,
     description: desc,
     canonical: `${SITE_ORIGIN}${path}`,
     jsonLd: {
@@ -59,16 +59,7 @@ export default function ServiceLocationPage() {
       serviceType: s.name,
       provider: {
         '@type': 'Plumber',
-        name: BUSINESS.name,
         telephone: '+19193511356',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: BUSINESS.address,
-          addressLocality: BUSINESS.city,
-          addressRegion: BUSINESS.state,
-          postalCode: BUSINESS.zip,
-          addressCountry: 'US',
-        },
       },
       areaServed: { '@type': 'City', name: `${a.name}, ${a.state}` },
       mainEntityOfPage: `${SITE_ORIGIN}${path}`,
@@ -140,7 +131,7 @@ export default function ServiceLocationPage() {
                 <p key={i}>{p}</p>
               ))}
               <p>
-                Garrison Plumbing serves {a.name}, {a.state}, from our base in Pittsboro. {a.blurb}
+                We serve {a.name}, {a.state}, from our base in Pittsboro. {a.blurb}
               </p>
             </div>
 
@@ -164,7 +155,7 @@ export default function ServiceLocationPage() {
                 {a.name} is one of our confirmed service areas. Call to describe the job and we will confirm whether
                 we can take it on for your part of town.
               </p>
-              <a href={PHONE_TEL} className="btn-primary mt-5" aria-label={`Call Garrison Plumbing about ${s.shortName} in ${a.name}`}>
+              <a href={PHONE_TEL} className="btn-primary mt-5" aria-label={`Call us about ${s.shortName} in ${a.name}`}>
                 <Phone className="h-5 w-5" aria-hidden="true" />
                 {s.ctaLabel} · {PHONE_DISPLAY}
               </a>
@@ -222,8 +213,8 @@ export default function ServiceLocationPage() {
       </section>
 
       <FinalCta
-        title={`Need ${s.shortName.toLowerCase()} in ${a.name}? Call Garrison Plumbing.`}
-        copy={`Discuss your plumbing issue directly with Garrison Plumbing and confirm service availability in ${a.name}, ${a.state}.`}
+        title={`Need ${s.shortName.toLowerCase()} in ${a.name}? Call Today.`}
+        copy={`Discuss your plumbing issue directly with us and confirm service availability in ${a.name}, ${a.state}.`}
       />
     </>
   );

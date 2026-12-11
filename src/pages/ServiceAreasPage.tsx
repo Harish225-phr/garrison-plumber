@@ -5,9 +5,9 @@ import { CallButton } from '@/components/CallButton';
 
 export default function ServiceAreasPage() {
   useSeo({
-    title: 'Plumbing Service Areas | Garrison Plumbing — Pittsboro, NC',
+    title: 'Plumbing Service Areas — Pittsboro, NC Plumber',
     description:
-      'Garrison Plumbing serves Pittsboro, Siler City, Apex, Cary, Raleigh, and Chapel Hill, NC with residential and commercial plumbing. Call 919-351-1356 to confirm availability.',
+      'We serve Pittsboro, Siler City, Apex, Cary, Raleigh, and Chapel Hill, NC with residential and commercial plumbing. Call 919-351-1356 to confirm availability.',
   });
 
   return (
@@ -18,15 +18,15 @@ export default function ServiceAreasPage() {
           <div className="mt-6 max-w-3xl">
             <span className="eyebrow">Service areas</span>
             <h1 className="mt-3 font-display text-4xl font-bold text-navy-950 md:text-5xl text-balance">
-              Where Garrison Plumbing works
+              Where we work
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-charcoal-600 text-pretty">
-              Based in Pittsboro, Garrison Plumbing serves a confirmed area across Chatham County and the surrounding
+              Based in Pittsboro, we serve a confirmed area across Chatham County and the surrounding
               region. Each area below has its own page with locally relevant plumbing detail, FAQs, and links to
               services offered there.
             </p>
             <div className="mt-7">
-              <CallButton size="lg" ctaLabel="Call Garrison Plumbing now" />
+              <CallButton size="lg" ctaLabel="Call us now" />
             </div>
           </div>
         </div>

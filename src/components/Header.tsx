@@ -39,12 +39,12 @@ export function Header() {
         Skip to content
       </a>
       <div className="container-wide flex h-16 items-center justify-between gap-4 md:h-20">
-        <Link to="/" className="flex items-center gap-2.5" aria-label="Garrison Plumbing home">
+        <Link to="/" className="flex items-center gap-2.5" aria-label="Plumbing Services home">
           <span className="grid h-10 w-10 place-items-center rounded-xl bg-navy-900 text-white shadow-soft md:h-11 md:w-11">
             <Droplet className="h-5 w-5 text-accent-400" aria-hidden="true" />
           </span>
           <span className="flex flex-col leading-none">
-            <span className="font-display text-lg font-bold text-navy-950 md:text-xl">Garrison Plumbing</span>
+            <span className="font-display text-lg font-bold text-navy-950 md:text-xl">Plumbing Services</span>
             <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-charcoal-500">Pittsboro, NC</span>
           </span>
         </Link>
@@ -69,7 +69,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             href={PHONE_TEL}
-            aria-label={`Call Garrison Plumbing at ${PHONE_DISPLAY}`}
+            aria-label={`Call our plumbing team at ${PHONE_DISPLAY}`}
             className="btn-primary hidden sm:inline-flex"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
@@ -110,7 +110,7 @@ export function Header() {
             <a
               href={PHONE_TEL}
               className="btn-primary btn-lg mt-3 w-full"
-              aria-label={`Call Garrison Plumbing at ${PHONE_DISPLAY}`}
+              aria-label={`Call our plumbing team at ${PHONE_DISPLAY}`}
             >
               <Phone className="h-5 w-5" aria-hidden="true" />
               Call {PHONE_DISPLAY}

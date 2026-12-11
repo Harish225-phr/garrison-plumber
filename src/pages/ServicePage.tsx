@@ -36,8 +36,8 @@ export default function ServicePage() {
   const path = `/${s.slug}-pittsboro-nc`;
 
   useSeo({
-    title: `${s.name} in Pittsboro, NC | Garrison Plumbing`,
-    description: `${s.excerpt} Call Garrison Plumbing at ${PHONE_DISPLAY} for ${s.shortName.toLowerCase()} in Pittsboro, NC and the surrounding area.`,
+    title: `${s.name} in Pittsboro, NC | Pittsboro Plumber`,
+    description: `${s.excerpt} Call us at ${PHONE_DISPLAY} for ${s.shortName.toLowerCase()} in Pittsboro, NC and the surrounding area.`,
     canonical: `${SITE_ORIGIN}${path}`,
     jsonLd: {
       '@context': 'https://schema.org',
@@ -45,16 +45,7 @@ export default function ServicePage() {
       serviceType: s.name,
       provider: {
         '@type': 'Plumber',
-        name: BUSINESS.name,
         telephone: '+19193511356',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: BUSINESS.address,
-          addressLocality: BUSINESS.city,
-          addressRegion: BUSINESS.state,
-          postalCode: BUSINESS.zip,
-          addressCountry: 'US',
-        },
       },
       areaServed: 'Pittsboro, NC',
       mainEntityOfPage: `${SITE_ORIGIN}${path}`,
@@ -192,10 +183,10 @@ export default function ServicePage() {
               </ul>
               <div className="mt-6 rounded-2xl bg-navy-50 p-4">
                 <StarRow />
-                <p className="mt-2 text-sm text-charcoal-600">Read verified reviews on our Google Maps listing.</p>
-                <a href={BUSINESS.mapsListing} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700">
-                  View on Google <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
+                <p className="mt-2 text-sm text-charcoal-600">Read verified reviews on Google.</p>
+                <Link to="/reviews" className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700">
+                  View reviews <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
               </div>
             </div>
           </aside>

@@ -21,7 +21,7 @@ export function CallButton({
   return (
     <a
       href={PHONE_TEL}
-      aria-label={ctaLabel || `Call Garrison Plumbing at ${PHONE_DISPLAY}`}
+      aria-label={ctaLabel || `Call our plumbing team at ${PHONE_DISPLAY}`}
       className={`${variantClass} ${sizeClass} ${className}`}
     >
       <Phone className="h-5 w-5" aria-hidden="true" />

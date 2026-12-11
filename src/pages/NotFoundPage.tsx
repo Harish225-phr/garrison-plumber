@@ -5,8 +5,8 @@ import { PHONE_DISPLAY, PHONE_TEL, NAV_LINKS } from '@/data/business';
 
 export default function NotFoundPage() {
   useSeo({
-    title: `Page Not Found | Garrison Plumbing — Pittsboro, NC`,
-    description: `The page you were looking for could not be found. Call Garrison Plumbing at ${PHONE_DISPLAY}.`,
+    title: `Page Not Found — Pittsboro, NC Plumber`,
+    description: `The page you were looking for could not be found. Call us at ${PHONE_DISPLAY}.`,
   });
 
   return (
@@ -20,7 +20,7 @@ export default function NotFoundPage() {
           The link may be broken or the page may have moved. Try one of these, or just call us.
         </p>
         <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-          <a href={PHONE_TEL} className="btn-primary btn-lg" aria-label={`Call Garrison Plumbing at ${PHONE_DISPLAY}`}>
+          <a href={PHONE_TEL} className="btn-primary btn-lg" aria-label={`Call our plumbing team at ${PHONE_DISPLAY}`}>
             <Phone className="h-5 w-5" aria-hidden="true" />
             Call {PHONE_DISPLAY}
           </a>

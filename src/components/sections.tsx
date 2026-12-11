@@ -145,7 +145,7 @@ export function SectionHeading({
 
 export function TrustStrip() {
   const items = [
-    { icon: ShieldCheck, label: BUSINESS.license },
+    { icon: ShieldCheck, label: 'Licensed & insured' },
     { icon: Clock, label: `${BUSINESS.yearsExperience} years in business` },
     { icon: MapPin, label: 'Based in Pittsboro, NC' },
     { icon: Phone, label: PHONE_DISPLAY },
@@ -168,8 +168,8 @@ export function TrustStrip() {
 }
 
 export function FinalCta({
-  title = 'Need a Plumber? Call Garrison Plumbing.',
-  copy = 'Discuss your plumbing issue directly with Garrison Plumbing and confirm service availability.',
+  title = 'Need a Plumber? Call Today.',
+  copy = 'Discuss your plumbing issue directly with us and confirm service availability.',
 }: {
   title?: string;
   copy?: string;
@@ -183,7 +183,7 @@ export function FinalCta({
           <h2 className="font-display text-3xl font-bold text-white md:text-4xl text-balance">{title}</h2>
           <p className="mt-4 text-lg text-navy-200 text-pretty">{copy}</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <a href={PHONE_TEL} className="btn-primary btn-lg" aria-label={`Call Garrison Plumbing at ${PHONE_DISPLAY}`}>
+            <a href={PHONE_TEL} className="btn-primary btn-lg" aria-label={`Call our plumbing team at ${PHONE_DISPLAY}`}>
               <Phone className="h-5 w-5" aria-hidden="true" />
               Call {PHONE_DISPLAY}
             </a>

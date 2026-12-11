@@ -34,23 +34,14 @@ export default function ServiceAreaPage() {
   const path = `/service-areas/${a.slug}-nc`;
 
   useSeo({
-    title: `Plumber in ${a.name}, ${a.state} | Garrison Plumbing`,
-    description: `Garrison Plumbing serves ${a.name}, ${a.state} with residential and commercial plumbing repair, drain cleaning, water heaters, and more. Based in Pittsboro. Call ${PHONE_DISPLAY}.`,
+    title: `Plumber in ${a.name}, ${a.state} | Pittsboro-Based Plumbing`,
+    description: `We serve ${a.name}, ${a.state} with residential and commercial plumbing repair, drain cleaning, water heaters, and more. Based in Pittsboro. Call ${PHONE_DISPLAY}.`,
     canonical: `${SITE_ORIGIN}${path}`,
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Plumber',
-      name: BUSINESS.name,
       telephone: '+19193511356',
       url: `${SITE_ORIGIN}${path}`,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: BUSINESS.address,
-        addressLocality: BUSINESS.city,
-        addressRegion: BUSINESS.state,
-        postalCode: BUSINESS.zip,
-        addressCountry: 'US',
-      },
       areaServed: { '@type': 'City', name: `${a.name}, ${a.state}` },
     },
   });
@@ -94,7 +85,7 @@ export default function ServiceAreaPage() {
             </h1>
             <p className="mt-5 text-lg text-navy-200 text-pretty">{a.blurb}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <CallButton variant="primary" size="lg" ctaLabel={`Call Garrison Plumbing for service in ${a.name}`} />
+              <CallButton variant="primary" size="lg" ctaLabel={`Call us for service in ${a.name}`} />
               <Link to="/service-areas" className="btn-outline border-white/30 bg-white/5 text-white hover:border-white/50 hover:bg-white/10">
                 All service areas
               </Link>
@@ -130,7 +121,7 @@ export default function ServiceAreaPage() {
                 {a.name} is one of our confirmed service areas. Call to describe the job and we will confirm service
                 availability for your part of town.
               </p>
-              <a href={PHONE_TEL} className="btn-primary mt-5" aria-label={`Call Garrison Plumbing about ${a.name}`}>
+              <a href={PHONE_TEL} className="btn-primary mt-5" aria-label={`Call us about ${a.name}`}>
                 <Phone className="h-5 w-5" aria-hidden="true" />
                 Call {PHONE_DISPLAY}
               </a>
@@ -169,8 +160,8 @@ export default function ServiceAreaPage() {
       </section>
 
       <FinalCta
-        title={`Need a plumber in ${a.name}? Call Garrison Plumbing.`}
-        copy={`Discuss your plumbing issue directly with Garrison Plumbing and confirm service availability in ${a.name}, ${a.state}.`}
+        title={`Need a plumber in ${a.name}? Call Today.`}
+        copy={`Discuss your plumbing issue directly with us and confirm service availability in ${a.name}, ${a.state}.`}
       />
     </>
   );

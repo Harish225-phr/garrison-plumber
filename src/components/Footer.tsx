@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, Droplet, ShieldCheck, Clock } from 'lucide-react';
+import { Phone, MapPin, Droplet, Clock } from 'lucide-react';
 import { BUSINESS, PHONE_DISPLAY, PHONE_TEL, NAV_LINKS, SERVICES, AREAS, servicePath } from '@/data/business';
 
 export function Footer() {
@@ -7,12 +7,12 @@ export function Footer() {
     <footer className="bg-navy-950 text-navy-100">
       <div className="container-wide grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4 lg:py-20">
         <div>
-          <Link to="/" className="flex items-center gap-2.5" aria-label="Garrison Plumbing home">
+          <Link to="/" className="flex items-center gap-2.5" aria-label="Plumbing Services home">
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-accent-300">
               <Droplet className="h-5 w-5" aria-hidden="true" />
             </span>
             <span className="flex flex-col leading-none">
-              <span className="font-display text-lg font-bold text-white">Garrison Plumbing</span>
+              <span className="font-display text-lg font-bold text-white">Plumbing Services</span>
               <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-navy-300">Pittsboro, NC</span>
             </span>
           </Link>
@@ -28,9 +28,7 @@ export function Footer() {
             <p className="flex items-start gap-3 text-navy-200">
               <MapPin className="mt-0.5 h-4 w-4 text-accent-400" aria-hidden="true" />
               <span>
-                {BUSINESS.address}
-                <br />
-                {BUSINESS.city}, {BUSINESS.state} {BUSINESS.zip}
+                {BUSINESS.city}, {BUSINESS.state}
               </span>
             </p>
           </div>
@@ -81,10 +79,6 @@ export function Footer() {
           </ul>
           <ul className="mt-6 space-y-2.5 text-sm text-navy-200">
             <li className="flex items-center gap-2">
-              <ShieldCheck className="h-4 w-4 text-accent-400" aria-hidden="true" />
-              {BUSINESS.license}
-            </li>
-            <li className="flex items-center gap-2">
               <Clock className="h-4 w-4 text-accent-400" aria-hidden="true" />
               Mon–Sat · Call to confirm
             </li>
@@ -94,9 +88,9 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="container-wide flex flex-col items-center justify-between gap-3 py-6 text-xs text-navy-300 md:flex-row">
-          <p>© {new Date().getFullYear()} Garrison Plumbing. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Plumbing Services. All rights reserved.</p>
           <p className="text-navy-400">
-            {BUSINESS.name} · {BUSINESS.serviceType} Plumbing · {BUSINESS.city}, {BUSINESS.state}
+            {BUSINESS.serviceType} Plumbing · {BUSINESS.city}, {BUSINESS.state}
           </p>
         </div>
       </div>

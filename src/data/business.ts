@@ -2,21 +2,14 @@ export const PHONE_DISPLAY = '919-351-1356';
 export const PHONE_TEL = 'tel:+19193511356';
 
 export const BUSINESS = {
-  name: 'Garrison Plumbing',
+  name: 'Plumbing Services',
   phone: PHONE_DISPLAY,
   phoneTel: PHONE_TEL,
-  address: '1200 Manco Dairy Rd',
   city: 'Pittsboro',
   state: 'NC',
-  zip: '27312',
   region: 'North Carolina',
-  mapsListing: 'https://maps.app.goo.gl/e6e2q4ijRxKJCsPi9',
-  license: 'NC Plumber License #32473',
   yearsExperience: '30+',
   serviceType: 'Residential & Commercial',
-  ownerName: 'Earlee Garrison',
-  mapsEmbed:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d414156.6355997827!2d-78.98433895000001!3d35.80978355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5074e811b4c4ff%3A0xe95a389f5aec50e1!2sGarrison%20Plumbing!5e0!3m2!1sen!2sin!4v1793006672181!5m2!1sen!2sin',
 };
 
 export type ServiceSlug =
@@ -133,7 +126,7 @@ export const SERVICES: Service[] = [
       'Fixtures that will not fully shut off',
     ],
     description: [
-      'Plumbing repair covers the broad day-to-day work that keeps water moving safely through your home or building. Whether a fitting has loosened, a fixture has worn out, or a hidden leak is slowly damaging drywall, Garrison Plumbing can assess the issue, explain what is happening, and recommend a clear path to fix it.',
+      'Plumbing repair covers the broad day-to-day work that keeps water moving safely through your home or building. Whether a fitting has loosened, a fixture has worn out, or a hidden leak is slowly damaging drywall, We can assess the issue, explain what is happening, and recommend a clear path to fix it.',
       'We work on residential and commercial systems throughout Pittsboro and the surrounding areas. Call to describe the problem you are seeing and we will help you decide whether a repair visit makes sense for your situation.',
     ],
     faqs: [
@@ -143,7 +136,7 @@ export const SERVICES: Service[] = [
       },
       {
         q: 'Can you work on both residential and commercial plumbing?',
-        a: 'Yes. Garrison Plumbing is a full-service residential and commercial plumbing company based in Pittsboro, NC.',
+        a: 'Yes. We are a full-service residential and commercial plumbing company based in Pittsboro, NC.',
       },
       {
         q: 'Do you handle small repairs like a dripping faucet?',
@@ -170,7 +163,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'Drain cleaning removes the buildup and blockages that slow or stop water from leaving your fixtures. Kitchen drains collect grease and food, bathroom drains collect hair and soap, and main lines can be affected by debris or root intrusion over time.',
-      'Garrison Plumbing can evaluate the affected drain and discuss the best approach to clear it. Call to describe the symptoms — which fixtures are slow, whether multiple drains are affected, and how long it has been happening — and we will help determine next steps.',
+      'We can evaluate the affected drain and discuss the best approach to clear it. Call to describe the symptoms — which fixtures are slow, whether multiple drains are affected, and how long it has been happening — and we will help determine next steps.',
     ],
     faqs: [
       {
@@ -206,7 +199,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'Leaks do not always show themselves. A small leak behind a wall or under a slab can run for weeks before it is noticed, wasting water and quietly damaging the structure around it. Leak detection is the process of narrowing down where that leak actually is before walls are opened or floors are torn up.',
-      'Garrison Plumbing can help assess the signs you are seeing and recommend a plan to locate and repair the leak. Call to describe the symptoms — where the moisture appears, how the bill has changed, and when it started.',
+      'We can help assess the signs you are seeing and recommend a plan to locate and repair the leak. Call to describe the symptoms — where the moisture appears, how the bill has changed, and when it started.',
     ],
     faqs: [
       {
@@ -242,7 +235,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'Pipes are the backbone of any plumbing system. Over time, joints loosen, materials corrode, and older pipes — particularly galvanized steel or aging copper — can develop pinhole leaks or fail outright. Pipe repair addresses the damaged section; replacement is the right call when a larger run has reached the end of its life.',
-      'Garrison Plumbing can evaluate the pipe in question, explain whether a repair or a replacement makes more sense, and outline the scope. Call to describe the pipe material, the symptom, and where it is located.',
+      'We can evaluate the pipe in question, explain whether a repair or a replacement makes more sense, and outline the scope. Call to describe the pipe material, the symptom, and where it is located.',
     ],
     faqs: [
       {
@@ -278,7 +271,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'A water heater that stops producing hot water or starts making noise often points to a specific failing part — a heating element, a thermostat, a relief valve, or sediment buildup in the tank. Repair can restore the unit without the cost of replacement when the rest of the heater is in serviceable condition.',
-      'Garrison Plumbing can talk through the symptoms, the age of the unit, and whether a repair or a new installation makes more sense for your home or business. Call to describe what the heater is doing.',
+      'We can talk through the symptoms, the age of the unit, and whether a repair or a new installation makes more sense for your home or business. Call to describe what the heater is doing.',
     ],
     faqs: [
       {
@@ -314,7 +307,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'A new water heater is an investment in reliable hot water for years. The right unit depends on the size of the household or business, the fixtures it serves, and whether a tank or tankless setup fits the property best. Proper installation protects that investment and keeps the system working safely.',
-      'Garrison Plumbing can help you think through the options and install the unit you choose. Call to discuss the property, your hot water needs, and the type of heater you are considering.',
+      'We can help you think through the options and install the unit you choose. Call to discuss the property, your hot water needs, and the type of heater you are considering.',
     ],
     faqs: [
       {
@@ -327,7 +320,7 @@ export const SERVICES: Service[] = [
       },
       {
         q: 'Do you handle permits for new installations?',
-        a: 'Yes, Garrison Plumbing handles permits where required. Call to discuss the installation details.',
+        a: 'Yes, we handle permits where required. Call to discuss the installation details.',
       },
     ],
     related: ['water-heater-repair', 'new-construction-plumbing', 'plumbing-repair'],
@@ -350,7 +343,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'Toilets are one of the most-used fixtures in any building, and most toilet problems come down to a few parts — the flapper, the fill valve, the flush handle, or the wax ring at the base. Many of these can be repaired without replacing the whole toilet; other times, a new toilet is the better long-term choice.',
-      'Garrison Plumbing can repair the failing parts or install a new toilet that fits the space and the plumbing. Call to describe the symptom — running water, a leak, a weak flush — and whether you are considering a replacement.',
+      'We can repair the failing parts or install a new toilet that fits the space and the plumbing. Call to describe the symptom — running water, a leak, a weak flush — and whether you are considering a replacement.',
     ],
     faqs: [
       {
@@ -386,7 +379,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'Faucets and fixtures combine function with the look of a room. A new faucet can solve persistent drips, modernize a kitchen or bath, and improve water efficiency. The work includes setting the fixture, connecting supply lines, and making sure everything seals correctly so no leaks develop under the counter.',
-      'Garrison Plumbing installs kitchen and bathroom faucets, sinks, and related fixtures. Call to describe the fixture and the location, and whether you are replacing an existing one or adding something new.',
+      'We install kitchen and bathroom faucets, sinks, and related fixtures. Call to describe the fixture and the location, and whether you are replacing an existing one or adding something new.',
     ],
     faqs: [
       {
@@ -422,7 +415,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'The sewer line carries waste from your home or building out to the municipal system. Problems in this line — clogs, cracks, root intrusion, or a collapsed section — show up as multiple slow or backing-up drains at once, often with odors or wet spots in the yard.',
-      'Garrison Plumbing can help assess the symptoms and recommend a repair or replacement plan. Call to describe what you are seeing across the building and outside.',
+      'We can help assess the symptoms and recommend a repair or replacement plan. Call to describe what you are seeing across the building and outside.',
     ],
     faqs: [
       {
@@ -458,7 +451,7 @@ export const SERVICES: Service[] = [
     ],
     description: [
       'Renovations and new construction are where the plumbing system is laid out from the start — the rough-in that runs through walls and floors, and the finish work that sets fixtures in place. Getting the layout right at the rough-in stage prevents expensive corrections later.',
-      'Garrison Plumbing handles residential and commercial construction plumbing, from additions and renovations to full new builds. Call to describe the project, the stage you are at, and the scope of plumbing involved.',
+      'We handle residential and commercial construction plumbing, from additions and renovations to full new builds. Call to describe the project, the stage you are at, and the scope of plumbing involved.',
     ],
     faqs: [
       {
@@ -471,7 +464,7 @@ export const SERVICES: Service[] = [
       },
       {
         q: 'Can you plumb a full new home or commercial building?',
-        a: 'Yes. Garrison Plumbing is a full-service residential and commercial plumbing company. Describe the project when you call.',
+        a: 'Yes. We are a full-service residential and commercial plumbing company. Describe the project when you call.',
       },
     ],
     related: ['water-heater-installation', 'faucet-installation', 'pipe-repair'],
@@ -486,9 +479,9 @@ export const AREAS: ServiceArea[] = [
     zipCode: '27312',
     county: 'Chatham County',
     blurb:
-      'Pittsboro, the Chatham County seat, blends a historic downtown with fast-growing residential development, and Garrison Plumbing is based right here.',
+      'Pittsboro, the Chatham County seat, blends a historic downtown with fast-growing residential development, and we are based right here.',
     intro: [
-      'Pittsboro is home to Garrison Plumbing. As a local business based at 1200 Manco Dairy Road, we serve homeowners, businesses, and builders across Pittsboro and the wider Chatham County area.',
+      'Pittsboro is home to our shop. As a local business, we serve homeowners, businesses, and builders across Pittsboro and the wider Chatham County area.',
       'From the older homes near the historic courthouse to the new construction spreading across the county, plumbing needs here range from aging pipe repairs to full rough-ins on new builds. Because we are local, a phone call reaches a team that knows the area and the common plumbing situations it produces.',
     ],
     localNeeds: [
@@ -500,7 +493,7 @@ export const AREAS: ServiceArea[] = [
     faqs: [
       {
         q: 'Are you actually located in Pittsboro?',
-        a: 'Yes. Garrison Plumbing is based at 1200 Manco Dairy Road in Pittsboro, NC 27312. We are a local business, not an out-of-town referral service.',
+        a: 'Yes. We are a local Pittsboro business, not an out-of-town referral service.',
       },
       {
         q: 'Do you work on the older homes near downtown Pittsboro?',
@@ -523,7 +516,7 @@ export const AREAS: ServiceArea[] = [
       'Siler City sits west of Pittsboro in Chatham County, with a mix of established neighborhoods, industrial sites, and rural homes.',
     intro: [
       'Siler City sits about 20 minutes west of Pittsboro in Chatham County. It is a community where residential neighborhoods, small industrial sites, and rural homes all meet, and each comes with its own plumbing considerations.',
-      'Garrison Plumbing serves Siler City from our base in Pittsboro. Call to describe the property and the plumbing issue, and we can confirm service availability for your part of town.',
+      'We serve Siler City from our base in Pittsboro. Call to describe the property and the plumbing issue, and we can confirm service availability for your part of town.',
     ],
     localNeeds: [
       'Established residential neighborhoods with aging fixtures and supply lines',
@@ -542,7 +535,7 @@ export const AREAS: ServiceArea[] = [
       },
       {
         q: 'Do you handle commercial plumbing in Siler City?',
-        a: 'Yes, Garrison Plumbing is a full-service residential and commercial plumbing company. Describe the business and the work when you call.',
+        a: 'Yes, we are a full-service residential and commercial plumbing company. Describe the business and the work when you call.',
       },
     ],
     image: MAIN_STREET,
@@ -557,7 +550,7 @@ export const AREAS: ServiceArea[] = [
       'Apex is a fast-growing Wake County town just east of Pittsboro, with a mix of new construction and established neighborhoods.',
     intro: [
       'Apex is one of the fastest-growing towns in the region, with new residential communities, established neighborhoods, and a busy commercial stretch. That growth means a wide range of plumbing needs — from new construction rough-ins to repairs in homes that are now a few decades old.',
-      'Garrison Plumbing serves Apex from our base in Pittsboro. Call to describe the property, the plumbing issue, and whether it is repair or new work.',
+      'We serve Apex from our base in Pittsboro. Call to describe the property, the plumbing issue, and whether it is repair or new work.',
     ],
     localNeeds: [
       'New construction neighborhoods requiring full rough-in and finish plumbing',
@@ -591,7 +584,7 @@ export const AREAS: ServiceArea[] = [
       'Cary is a large, established Wake County town with mature neighborhoods, higher-end homes, and steady renovation activity.',
     intro: [
       'Cary is one of the larger towns in our service area, with mature neighborhoods, established commercial areas, and a steady stream of renovations and upgrades. Plumbing needs here often center on updating aging fixtures, replacing older water heaters, and reconfiguring plumbing during remodels.',
-      'Garrison Plumbing serves Cary from our base in Pittsboro. Call to describe the home, the project, and whether it is a repair, an installation, or a renovation.',
+      'We serve Cary from our base in Pittsboro. Call to describe the home, the project, and whether it is a repair, an installation, or a renovation.',
     ],
     localNeeds: [
       'Established neighborhoods with aging supply lines and fixtures',
@@ -625,7 +618,7 @@ export const AREAS: ServiceArea[] = [
       'Raleigh, the state capital, is the largest market in our confirmed service area, with a wide mix of homes, businesses, and construction.',
     intro: [
       'Raleigh is the largest city in our confirmed service area, with a mix of historic homes, established suburbs, and constant new construction. The range of buildings here means an equally wide range of plumbing work — from repairs in older homes to rough-ins on new builds.',
-      'Garrison Plumbing serves Raleigh from our base in Pittsboro. Call to describe the property, the plumbing issue, and the part of town you are in.',
+      'We serve Raleigh from our base in Pittsboro. Call to describe the property, the plumbing issue, and the part of town you are in.',
     ],
     localNeeds: [
       'Repairs in older Raleigh homes with original plumbing',
@@ -640,7 +633,7 @@ export const AREAS: ServiceArea[] = [
       },
       {
         q: 'Can you handle commercial plumbing in Raleigh?',
-        a: 'Yes. Garrison Plumbing is a full-service residential and commercial plumbing company. Describe the business and the work when you call.',
+        a: 'Yes. We are a full-service residential and commercial plumbing company. Describe the business and the work when you call.',
       },
       {
         q: 'Do you work on older homes in established Raleigh neighborhoods?',
@@ -659,7 +652,7 @@ export const AREAS: ServiceArea[] = [
       'Chapel Hill, home to UNC, mixes longtime residential neighborhoods, student housing, and commercial corridors near the university.',
     intro: [
       'Chapel Hill is a unique market in our service area, with a mix of established residential neighborhoods, higher-density housing, and commercial properties near the university. Plumbing needs here run from repairs in older homes to fixture and water heater replacement and renovation work.',
-      'Garrison Plumbing serves Chapel Hill from our base in Pittsboro. Call to describe the property and the plumbing issue.',
+      'We serve Chapel Hill from our base in Pittsboro. Call to describe the property and the plumbing issue.',
     ],
     localNeeds: [
       'Established neighborhoods with aging fixtures and water heaters',

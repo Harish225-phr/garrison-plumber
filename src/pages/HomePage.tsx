@@ -14,24 +14,15 @@ import { CallButton } from '@/components/CallButton';
 
 export default function HomePage() {
   useSeo({
-    title: `Garrison Plumbing | Pittsboro, NC Plumber — Call ${PHONE_DISPLAY}`,
+    title: `Pittsboro, NC Plumber — Call ${PHONE_DISPLAY} | Plumbing Services`,
     description:
-      'Garrison Plumbing is a full-service residential and commercial plumber based in Pittsboro, NC, serving Chatham County and the surrounding area. Call 919-351-1356 for plumbing repair, drain cleaning, water heaters, and more.',
+      'Full-service residential and commercial plumber based in Pittsboro, NC, serving Chatham County and the surrounding area. Call 919-351-1356 for plumbing repair, drain cleaning, water heaters, and more.',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Plumber',
-      name: BUSINESS.name,
       telephone: '+19193511356',
       url: SITE_ORIGIN,
       image: `${SITE_ORIGIN}/favicon.svg`,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: BUSINESS.address,
-        addressLocality: BUSINESS.city,
-        addressRegion: BUSINESS.state,
-        postalCode: BUSINESS.zip,
-        addressCountry: 'US',
-      },
       areaServed: ['Pittsboro, NC', 'Siler City, NC', 'Apex, NC', 'Cary, NC', 'Raleigh, NC', 'Chapel Hill, NC'],
       knowsAbout: [
         'Plumbing repair',
@@ -69,18 +60,18 @@ export default function HomePage() {
               Plumbing Services in Pittsboro, North Carolina
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-navy-200 text-pretty">
-              Need help with a plumbing problem or installation? Call Garrison Plumbing to discuss your plumbing needs
+              Need help with a plumbing problem or installation? Call us to discuss your plumbing needs
               and confirm service availability.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <CallButton variant="primary" size="lg" ctaLabel="Call Garrison Plumbing now" />
+              <CallButton variant="primary" size="lg" ctaLabel="Call us now" />
               <Link to="/services" className="btn-outline border-white/30 bg-white/5 text-white hover:border-white/50 hover:bg-white/10">
                 Explore Plumbing Services
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
               </Link>
             </div>
             <p className="mt-6 text-sm text-navy-300">
-              {BUSINESS.serviceType} plumbing · {BUSINESS.yearsExperience} years in business · {BUSINESS.license}
+              {BUSINESS.serviceType} plumbing · {BUSINESS.yearsExperience} years in business · Licensed & insured
             </p>
           </div>
         </div>
@@ -98,14 +89,13 @@ export default function HomePage() {
                 A local Pittsboro plumber you can talk to directly
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-charcoal-600 text-pretty">
-                Garrison Plumbing is a full-service residential and commercial plumbing company based at {BUSINESS.address}{' '}
-                in Pittsboro. With {BUSINESS.yearsExperience} years in business, we work on everything from small
+                We are a full-service residential and commercial plumbing company based in Pittsboro. With {BUSINESS.yearsExperience} years in business, we work on everything from small
                 repairs to full new construction plumbing across Chatham County and the surrounding area.
               </p>
               <ul className="mt-6 space-y-3">
                 <li className="flex items-start gap-3 text-charcoal-700">
                   <ShieldCheck className="mt-0.5 h-5 w-5 text-accent-700" aria-hidden="true" />
-                  <span>{BUSINESS.license} — verify with the NC Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors.</span>
+                  <span>Fully licensed and insured — credentials available on request.</span>
                 </li>
                 <li className="flex items-start gap-3 text-charcoal-700">
                   <Phone className="mt-0.5 h-5 w-5 text-accent-700" aria-hidden="true" />
@@ -120,18 +110,16 @@ export default function HomePage() {
               </div>
               <p className="mt-3 text-3xl font-bold text-navy-950">Read what customers say</p>
               <p className="mt-3 text-charcoal-600">
-                Garrison Plumbing has a public Google Maps listing with customer reviews. We do not display fabricated
+                Genuine customer reviews live on Google. We do not display fabricated
                 testimonials on this site — read the real reviews directly on Google.
               </p>
-              <a
-                href={BUSINESS.mapsListing}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/reviews"
                 className="btn-outline mt-5"
               >
-                View reviews on Google
+                View our reviews
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -142,7 +130,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Plumbing services"
             title="Full-service plumbing for homes and businesses"
-            intro="From a single dripping faucet to full new construction rough-ins, Garrison Plumbing covers a complete range of residential and commercial plumbing work. Call to confirm the service you need."
+            intro="From a single dripping faucet to full new construction rough-ins, we cover a complete range of residential and commercial plumbing work. Call to confirm the service you need."
           />
           <div className="mt-10">
             <ServiceCardGrid />
@@ -154,7 +142,7 @@ export default function HomePage() {
         <div className="container-wide">
           <div className="grid gap-10 md:grid-cols-2 md:items-start">
             <div>
-              <span className="eyebrow">Why call Garrison Plumbing</span>
+              <span className="eyebrow">Why call us</span>
               <h2 className="mt-3 text-3xl font-bold text-navy-950 md:text-4xl text-balance">
                 Talk through the problem first, then decide what to do
               </h2>
@@ -167,7 +155,7 @@ export default function HomePage() {
                 {[
                   {
                     title: 'A real person answers',
-                    body: 'No call center, no phone tree, no lead form. One call reaches Garrison Plumbing directly.',
+                    body: 'No call center, no phone tree, no lead form. One call reaches us directly.',
                   },
                   {
                     title: 'Explanations before work',
@@ -194,7 +182,7 @@ export default function HomePage() {
                 ))}
               </ul>
               <div className="mt-8">
-                <CallButton size="lg" ctaLabel="Call Garrison Plumbing now" />
+                <CallButton size="lg" ctaLabel="Call us now" />
               </div>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -220,22 +208,17 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="From our customers"
             title="Reviews on Google"
-            intro="We do not publish testimonials on this site. Read the genuine reviews customers have left on our public Google Maps listing."
+            intro="We do not publish testimonials on this site. Read the genuine reviews customers have left on Google."
             align="center"
           />
           <div className="mt-8 flex flex-col items-center justify-center gap-4">
             <StarRow />
-            <a
-              href={BUSINESS.mapsListing}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
+            <Link to="/reviews" className="btn-primary">
               <MessageSquareQuote className="h-5 w-5" aria-hidden="true" />
-              Read reviews on Google
-            </a>
+              Read our reviews
+            </Link>
             <p className="max-w-xl text-center text-sm text-charcoal-500">
-              Review count and rating change over time. Visit the Google Maps listing for the current, verified
+              Review count and rating change over time. Visit our reviews page for the current, verified
               information.
             </p>
           </div>
@@ -246,8 +229,8 @@ export default function HomePage() {
         <div className="container-wide">
           <SectionHeading
             eyebrow="Service areas"
-            title="Where Garrison Plumbing works"
-            intro="Based in Pittsboro, Garrison Plumbing serves a confirmed area across Chatham County and the surrounding region. Each area has its own page with locally relevant detail."
+            title="Where we work"
+            intro="Based in Pittsboro, we serve a confirmed area across Chatham County and the surrounding region. Each area has its own page with locally relevant detail."
           />
           <div className="mt-10">
             <AreaCardGrid />

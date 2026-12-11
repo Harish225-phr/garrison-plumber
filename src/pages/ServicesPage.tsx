@@ -5,9 +5,9 @@ import { CallButton } from '@/components/CallButton';
 
 export default function ServicesPage() {
   useSeo({
-    title: 'Plumbing Services in Pittsboro, NC | Garrison Plumbing',
+    title: 'Plumbing Services in Pittsboro, NC | Pittsboro Plumber',
     description:
-      'Full-service residential and commercial plumbing from Garrison Plumbing in Pittsboro, NC — plumbing repair, drain cleaning, leak detection, water heaters, sewer lines, and new construction. Call 919-351-1356.',
+      'Full-service residential and commercial plumbing in Pittsboro, NC — plumbing repair, drain cleaning, leak detection, water heaters, sewer lines, and new construction. Call 919-351-1356.',
   });
 
   return (
@@ -21,12 +21,12 @@ export default function ServicesPage() {
               Residential & commercial plumbing in Pittsboro, NC
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-charcoal-600 text-pretty">
-              Garrison Plumbing handles a complete range of plumbing work across Pittsboro and the surrounding area.
+              We handle a complete range of plumbing work across Pittsboro and the surrounding area.
               Each service below has its own page with detail, common problems, and FAQs. Not sure which fits your
               situation? Call and describe what you are seeing.
             </p>
             <div className="mt-7">
-              <CallButton size="lg" ctaLabel="Call Garrison Plumbing now" />
+              <CallButton size="lg" ctaLabel="Call us now" />
             </div>
           </div>
         </div>

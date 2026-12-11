@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Phone, MapPin, Wrench, Building2, Star, ExternalLink } from 'lucide-react';
+import { ShieldCheck, Phone, MapPin, Wrench, Building2, Star } from 'lucide-react';
 import { useSeo, SITE_ORIGIN } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FinalCta } from '@/components/sections';
@@ -8,25 +8,16 @@ import { BUSINESS, PHONE_DISPLAY, IMAGES } from '@/data/business';
 
 export default function AboutPage() {
   useSeo({
-    title: 'About Garrison Plumbing | Pittsboro, NC Plumber',
+    title: 'About Us | Pittsboro, NC Plumber',
     description:
-      'Garrison Plumbing is a full-service residential and commercial plumber based at 1200 Manco Dairy Rd, Pittsboro, NC. Call 919-351-1356 to discuss your plumbing needs.',
+      'We are a full-service residential and commercial plumber serving Pittsboro, NC. Call 919-351-1356 to discuss your plumbing needs.',
     canonical: `${SITE_ORIGIN}/about`,
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Plumber',
-      name: BUSINESS.name,
       telephone: '+19193511356',
       url: SITE_ORIGIN,
       image: `${SITE_ORIGIN}/favicon.svg`,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: BUSINESS.address,
-        addressLocality: BUSINESS.city,
-        addressRegion: BUSINESS.state,
-        postalCode: BUSINESS.zip,
-        addressCountry: 'US',
-      },
     },
   });
 
@@ -38,14 +29,14 @@ export default function AboutPage() {
           <div className="mt-6 max-w-3xl">
             <span className="eyebrow">About</span>
             <h1 className="mt-3 font-display text-4xl font-bold text-navy-950 md:text-5xl text-balance">
-              About Garrison Plumbing
+              About Our Plumbing Service
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-charcoal-600 text-pretty">
               A full-service residential and commercial plumbing company based in Pittsboro, North Carolina, serving
               Chatham County and the surrounding area.
             </p>
             <div className="mt-7">
-              <CallButton size="lg" ctaLabel="Call Garrison Plumbing now" />
+              <CallButton size="lg" ctaLabel="Call our team now" />
             </div>
           </div>
         </div>
@@ -59,7 +50,7 @@ export default function AboutPage() {
               Based in Pittsboro, working across the region
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-charcoal-600 text-pretty">
-              Garrison Plumbing operates from {BUSINESS.address} in Pittsboro, NC. With {BUSINESS.yearsExperience}{' '}
+              We operate from Pittsboro, NC. With {BUSINESS.yearsExperience}{' '}
               years in business, we handle a complete range of plumbing work — from a single dripping faucet to full
               new construction plumbing, for both residential and commercial customers.
             </p>
@@ -70,7 +61,7 @@ export default function AboutPage() {
             <ul className="mt-6 space-y-3">
               <li className="flex items-start gap-3 text-charcoal-700">
                 <ShieldCheck className="mt-0.5 h-5 w-5 text-accent-700" aria-hidden="true" />
-                <span>{BUSINESS.license} — verifiable with the NC Board of Examiners.</span>
+                <span>Fully licensed and insured — credentials available on request.</span>
               </li>
               <li className="flex items-start gap-3 text-charcoal-700">
                 <Wrench className="mt-0.5 h-5 w-5 text-accent-700" aria-hidden="true" />
@@ -134,20 +125,11 @@ export default function AboutPage() {
               Verified on Google
             </h2>
             <p className="mt-3 text-navy-200">
-              We do not publish testimonials on this site. Read genuine reviews from customers on our public Google
-              Maps listing — review count and rating are shown there, kept current by Google.
+              We do not publish testimonials on this site. Genuine customer reviews live on Google — review count and
+              rating are shown there, kept current by Google.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <a
-                href={BUSINESS.mapsListing}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-              >
-                View reviews on Google
-                <ExternalLink className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <Link to="/reviews" className="btn-outline border-white/30 bg-white/5 text-white hover:border-white/50 hover:bg-white/10">
+              <Link to="/reviews" className="btn-primary">
                 Go to Reviews page
               </Link>
             </div>
