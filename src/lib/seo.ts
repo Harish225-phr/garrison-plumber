@@ -11,7 +11,7 @@ export interface SeoMeta {
   jsonLd?: object | object[];
 }
 
-const SITE_ORIGIN = 'https://garrisonplumbingnc.com';
+const SITE_ORIGIN = 'https://plumbing-services-pittsboro.com';
 
 function setTag(selector: string, attr: string, value: string) {
   let el = document.head.querySelector(selector) as HTMLMetaElement | null;
